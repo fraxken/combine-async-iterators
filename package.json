@@ -37,7 +37,7 @@
     },
     "homepage": "https://github.com/fraxken/combine-async-iterators#readme",
     "devDependencies": {
-        "@openally/config.eslint": "3.0.3",
+        "@openally/config.eslint": "3.1.0",
         "@types/node": "26.6.11"
     }
 }
